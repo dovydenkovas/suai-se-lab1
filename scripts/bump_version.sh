@@ -6,5 +6,5 @@ if [ $# -ne 1 ]; then
 fi 
 
 sed -i README.md -e "s|version [0-9]*\.[0-9]*\.[0-9]*|version $1|"
-sed -i templates/index.html -e "s|Версия [0-9]*\.[0-9]*\.[0-9]*|Версия $1|"
+sed -i html/index.html -e "s|Версия [0-9]*\.[0-9]*\.[0-9]*|Версия $1|"
 
